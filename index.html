@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>公務員のための円満退職マニュアル</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',    // 深い青（公務員らしい信頼感）
+                        secondary: '#3b82f6',  // 明るい青
+                        accent: '#f59e0b',     // アクセント（警告・重要ポイント）
+                        bgLight: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 4px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #3b82f6;
+            border: 3px solid #eff6ff;
+        }
+    </style>
+</head>
+<body class="bg-bgLight text-slate-800 leading-relaxed">
+
+    <!-- Header -->
+    <header class="bg-primary text-white py-12 px-4 shadow-md text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">公務員のための円満退職マニュアル</h1>
+            <p class="text-lg md:text-xl text-blue-100 mb-6">次のステージへスマートに旅立つための完全ガイド</p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8">
+        
+        <!-- Intro -->
+        <section class="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-10 border border-slate-100 text-center">
+            <p class="text-lg">
+            公務員の退職は、民間企業とは異なる「お役所特有のしきたりや決裁ルート」が存在します。<br>
+            揉めることなく、かつ自分の権利（有給など）をしっかり確保して辞めるためのノウハウをまとめました。</p>
+        </section>
+
+        <!-- The 3 Golden Rules -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-primary mb-6 flex items-center border-b-2 border-secondary pb-2">
+                <svg class="w-6 h-6 mr-2 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                絶対に外せない！円満退職のための3つの鉄則
+            </h2>
+            <div class="grid gap-6 md:grid-cols-3">
+                
+                <!-- Rule 1 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 border-t-4 border-secondary hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-secondary text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-lg mr-3">1</span>
+                        <h3 class="font-bold text-lg">「相談」のジャブから打つ</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-3">いきなり「辞めます」と退職届を突きつけるのは角が立ち、慰留の猛反発を受けます。</p>
+                    <div class="bg-blue-50 p-3 rounded text-sm text-slate-800 border-l-4 border-blue-400">
+                        <strong class="block text-primary mb-1">💡 成功のコツ</strong>
+                        まずは「今後のキャリアについてご相談が…」と面談をセット。その日は「悩んでいる」という体でジャブを打ち、<strong>翌日以降の面談で「やはり退職の意志は固いです」と正式に伝える</strong>ことで、上司の顔を立てつつスムーズに話を進められます。
+                    </div>
+                </div>
+
+                <!-- Rule 2 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 border-t-4 border-secondary hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-secondary text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-lg mr-3">2</span>
+                        <h3 class="font-bold text-lg">有給から逆算し最終日を提示</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-3">「いつ辞めればいいですか？」と受け身になるのはNG。公務員は有給が大量に余っていることが大半です。</p>
+                    <div class="bg-blue-50 p-3 rounded text-sm text-slate-800 border-l-4 border-blue-400">
+                        <strong class="block text-primary mb-1">💡 成功のコツ</strong>
+                        退職日から<strong>有給消化日数を逆算し、「〇月〇日を最終出社日にしたい」と確定させたスケジュールを自分で作って提示</strong>しましょう。引き継ぎ期間（約1ヶ月）も考慮した現実的なプランであることが鍵です。
+                    </div>
+                </div>
+
+                <!-- Rule 3 -->
+                <div class="bg-white rounded-xl shadow-sm p-6 border-t-4 border-secondary hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-4">
+                        <span class="bg-secondary text-white rounded-full w-8 h-8 flex items-center justify-center font-bold text-lg mr-3">3</span>
+                        <h3 class="font-bold text-lg">上層部への根回しを見越す</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 mb-3">公務員の決裁ルートは長いです。係長→課長補佐→課長→部長→人事課と話が通るのに時間がかかります。</p>
+                    <div class="bg-blue-50 p-3 rounded text-sm text-slate-800 border-l-4 border-blue-400">
+                        <strong class="block text-primary mb-1">💡 成功のコツ</strong>
+                        「1ヶ月前で十分だろう」は通用しないことが多いです。<strong>可能な限り早め（理想は2〜3ヶ月前、遅くとも最終出社日の1ヶ月前まで）には直属の上司に最初のジャブ</strong>を打ちましょう。年度末退職の場合は、異動内示の前（秋〜年内）に伝えるのがマナーとされています。
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Interactive Calculator -->
+        <section class="bg-white rounded-xl shadow-md p-6 md:p-8 mb-12 border border-slate-200">
+            <h2 class="text-xl font-bold text-primary mb-4 text-center">📅 退職スケジュール逆算シミュレーター</h2>
+            <p class="text-sm text-slate-500 text-center mb-6">希望の退職日と残りの有給日数を入力して、最終出社日と「上司へジャブを打つべき時期」を確認しましょう。</p>
+            
+            <div class="max-w-md mx-auto flex flex-col gap-4">
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1">正式な退職予定日</label>
+                    <input type="date" id="retireDate" class="w-full p-2 border border-slate-300 rounded focus:ring-2 focus:ring-secondary focus:border-secondary outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1">消化したい有給の日数 (日)</label>
+                    <input type="number" id="ptoDays" min="0" max="40" value="20" class="w-full p-2 border border-slate-300 rounded focus:ring-2 focus:ring-secondary focus:border-secondary outline-none">
+                </div>
+                <button onclick="calculateDates()" class="w-full bg-secondary hover:bg-blue-600 text-white font-bold py-3 px-4 rounded transition-colors mt-2">
+                    スケジュールを計算する
+                </button>
+            </div>
+
+            <div id="resultBox" class="hidden mt-8 p-6 bg-slate-50 rounded-lg border border-slate-200">
+                <h3 class="text-lg font-bold text-center mb-4">あなたの退職スケジュール目安</h3>
+                <ul class="space-y-3">
+                    <li class="flex justify-between items-center p-3 bg-white rounded shadow-sm border-l-4 border-accent">
+                        <div class="flex flex-col">
+                            <span class="text-sm font-medium">上司への相談(ジャブ)期限目安:</span>
+                            <span class="text-xs text-slate-500">※期間が短い場合も可能な限り早く</span>
+                        </div>
+                        <span id="resJabDate" class="font-bold text-lg text-primary text-right"></span>
+                    </li>
+                    <li class="flex justify-between items-center p-3 bg-white rounded shadow-sm border-l-4 border-secondary">
+                        <span class="text-sm font-medium">最終出社日:</span>
+                        <span id="resFinalOfficeDate" class="font-bold text-lg text-primary"></span>
+                    </li>
+                    <li class="flex justify-between items-center p-3 bg-white rounded shadow-sm border-l-4 border-slate-400">
+                        <span class="text-sm font-medium">退職日(籍がなくなる日):</span>
+                        <span id="resRetireDate" class="font-bold text-lg text-primary"></span>
+                    </li>
+                </ul>
+                <p class="text-xs text-slate-400 mt-4 text-center">※土日のみを考慮した簡易計算です。祝日や夏季休暇等の特休は手動で微調整してください。</p>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-primary mb-8 border-b-2 border-secondary pb-2">退職完了までのロードマップ</h2>
+            
+            <div class="relative pl-8 border-l-2 border-slate-200 ml-4 md:ml-8 space-y-10">
+                
+                <!-- Step 1 -->
+                <div class="relative timeline-item">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">【ステップ1：退職決意〜】 準備と「ジャブ」の投下</h3>
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-100">
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong>引き継ぎ資料の骨子作成：</strong> いつ辞めてもいいように、自分の業務の棚卸しをこっそり始めます。</li>
+                            <li><strong>直属の上司へアポ取り：</strong> 「少しお時間よろしいでしょうか」と個室での面談をセット。</li>
+                            <li><strong>【重要】面談1日目（ジャブ）：</strong> 「実は今後のキャリアで悩んでおりまして…」と相談ベースで話す。上司の慰留やアドバイスを一旦持ち帰る姿勢を見せる。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative timeline-item">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">【ステップ2：ジャブの翌日以降】 正式決定の報告とスケジュール交渉</h3>
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-100">
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong>【重要】面談2日目（正式決定）：</strong> 「昨日はありがとうございました。一晩（または週末）しっかり考えましたが、やはり退職する決意に変わりはありません。<strong>実はすでに転職先から内定をいただき、承諾も済ませております</strong>」と伝え、覆らない決定事項であることを明確にします。</li>
+                            <li><strong>最終出社日の提示：</strong> 「○月○日付で退職します。有給が○日残っているので、最終出社日は○月○日とさせてください。引き継ぎはそれまでに完璧に終わらせます」と、<strong>引き継ぎの責任感とセットで提示</strong>します。</li>
+                            <li><strong>退職願の提出：</strong> フォーマットは自治体や省庁によって異なります。人事または総務の担当者にこっそり確認し、指定の様式で提出します。（※公務員は「退職届」ではなく「退職願（または辞職願）」が一般的です）</li>
+                        </ul>
+                        <div class="mt-4 p-3 bg-red-50 text-red-700 text-sm rounded border border-red-200">
+                            <strong>⚠️ 注意点：</strong> 人事課やさらに上の上司から面談に呼ばれることがあります。理由は「引き止め」または「パワハラ等の調査」です。意志が固いこと、個人的な理由（キャリアアップ等）であることを淡々と伝えましょう。
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative timeline-item">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">【ステップ3：退職願提出〜最終出社日】 完璧な引き継ぎと挨拶</h3>
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-100">
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li><strong>引き継ぎ書は「誰が見てもわかる」レベルに：</strong> 公務員の異動は素人がいきなり担当になることも多いです。マニュアル化を徹底し、「立つ鳥跡を濁さず」を実行します。</li>
+                            <li><strong>最終出社日の挨拶回り：</strong> （必要があれば、お菓子などを持参し）お世話になった方々へ挨拶。</li>
+                            <li><strong>備品の返却：</strong> 職員証、共済組合証（健康保険証）、公用携帯、名刺などを確実に返却します。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative timeline-item">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2">【ステップ4：有給消化中〜退職日】</h3>
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-100">
+                        <ul class="list-disc list-inside space-y-2 text-slate-700">
+                            <li>有給消化中は「まだ公務員」です。副業規定（公務員法）が適用されるため、この期間中に新しい会社で働き始める等の行為は原則禁止です。（※転職先との調整が必要）</li>
+                            <li>退職日を迎えたら、晴れて自由の身です。共済組合から国民健康保険への切り替え（または転職先への加入）、年金の手続きなどを速やかに行いましょう。</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-800 text-slate-400 py-8 text-center text-sm mt-12">
+        <p>© 2026 公務員のための円満退職マニュアル｜TechVillage
+        </p>
+        <p class="mt-2">※本サイトの情報は一般的な目安であり、所属する自治体や組織の規則（例規集）を必ずご確認ください。</p>
+    </footer>
+
+    <!-- JavaScript for Calculator -->
+    <script>
+        function calculateDates() {
+            const retireDateInput = document.getElementById('retireDate').value;
+            const ptoDaysInput = parseInt(document.getElementById('ptoDays').value, 10);
+
+            if (!retireDateInput) {
+                alert("退職予定日を入力してください。");
+                return;
+            }
+
+            const retireDate = new Date(retireDateInput);
+            
+            // Calculate Final Office Date (skipping weekends)
+            let finalOfficeDate = new Date(retireDate);
+            let remainingPto = isNaN(ptoDaysInput) ? 0 : ptoDaysInput;
+
+            // Step backwards day by day, consuming PTO on weekdays
+            // (Assuming retirement date itself is the last day of PTO if it's a weekday)
+            while (remainingPto > 0) {
+                // Move back one day
+                finalOfficeDate.setDate(finalOfficeDate.getDate() - 1);
+                
+                const dayOfWeek = finalOfficeDate.getDay();
+                // 0 is Sunday, 6 is Saturday
+                if (dayOfWeek !== 0 && dayOfWeek !== 6) {
+                    remainingPto--;
+                }
+            }
+
+            // Ensure the final office day itself is a weekday
+            while (finalOfficeDate.getDay() === 0 || finalOfficeDate.getDay() === 6) {
+                finalOfficeDate.setDate(finalOfficeDate.getDate() - 1);
+            }
+
+            // Calculate Jab Date (approx 1.5 months before final office date as a guide)
+            const jabDate = new Date(finalOfficeDate);
+            jabDate.setMonth(jabDate.getMonth() - 1);
+            jabDate.setDate(jabDate.getDate() - 15);
+
+            // Formatting dates
+            const formatDate = (date) => {
+                const y = date.getFullYear();
+                const m = date.getMonth() + 1;
+                const d = date.getDate();
+                const days = ['日', '月', '火', '水', '木', '金', '土'];
+                const dayStr = days[date.getDay()];
+                return `${y}年${m}月${d}日 (${dayStr})`;
+            };
+
+            // Display Results
+            document.getElementById('resRetireDate').innerText = formatDate(retireDate);
+            document.getElementById('resFinalOfficeDate').innerText = formatDate(finalOfficeDate);
+            document.getElementById('resJabDate').innerText = `${formatDate(jabDate)} 頃まで`;
+
+            // Show the result box
+            const resultBox = document.getElementById('resultBox');
+            resultBox.classList.remove('hidden');
+            resultBox.classList.add('animate-fade-in');
+        }
+
+        // Set default date to 3 months from now for the demo
+        document.addEventListener("DOMContentLoaded", () => {
+            const today = new Date();
+            today.setMonth(today.getMonth() + 3);
+            const yyyy = today.getFullYear();
+            const mm = String(today.getMonth() + 1).padStart(2, '0');
+            const dd = String(today.getDate()).padStart(2, '0');
+            document.getElementById('retireDate').value = `${yyyy}-${mm}-${dd}`;
+        });
+    </script>
+</body>
+</html>
